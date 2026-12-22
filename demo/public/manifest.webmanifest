@@ -1,0 +1,29 @@
+{
+  "name": "翼羽工具箱 - 纯前端在线工具",
+  "short_name": "翼羽工具箱",
+  "description": "150+ 款纯前端在线工具，浏览器本地处理，文件不上传，免费免登录，即用即走。",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#2563EB",
+  "lang": "zh-CN",
+  "icons": [
+    {
+      "src": "/pwa-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/pwa-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": [
+    "utilities",
+    "productivity"
+  ]
+}

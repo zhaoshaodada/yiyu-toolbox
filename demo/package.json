@@ -1,0 +1,25 @@
+{
+  "name": "yiyu-toolbox-demo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "翼羽工具箱 演示版 - 纯前端在线工具架构示例 / Demo snippets of Yiyu Toolbox",
+  "scripts": {
+    "dev": "nuxt dev",
+    "build": "nuxt build",
+    "preview": "nuxt preview"
+  },
+  "dependencies": {
+    "nuxt": "^3.13.1",
+    "vue": "^3.4.38",
+    "pdfjs-dist": "3.11.174",
+    "jspdf": "2.5.2",
+    "crypto-js": "^4.1.1",
+    "marked": "^18.1.2",
+    "pinyin-pro": "^3.29.5"
+  },
+  "devDependencies": {
+    "@nuxtjs/tailwindcss": "^6.12.1",
+    "@nuxtjs/sitemap": "^6.0.1",
+    "typescript": "^5.6.0"
+  }
+}
